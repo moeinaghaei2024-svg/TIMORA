@@ -1,0 +1,124 @@
+
+/* TABLETS */
+@media (max-width: 900px) {
+
+    .clock-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .hero {
+        padding-top: 75px;
+    }
+
+    .clock-card {
+        padding: 20px;
+    }
+
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+
+    .app-container {
+        width: 90%;
+    }
+
+    .header {
+        min-height: 70px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .theme-btn {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 65px 5px 45px;
+    }
+
+    .hero h1 {
+        font-size: clamp(36px, 10vw, 52px);
+        letter-spacing: -2px;
+        margin: 18px 0;
+    }
+
+    .hero-description {
+        font-size: 13px;
+        max-width: 280px;
+        margin: auto;
+    }
+
+    .search-section {
+        margin-bottom: 55px;
+    }
+
+    .search-box {
+        height: 53px;
+        padding: 0 12px;
+    }
+
+    .search-box input {
+        font-size: 13px;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .clock-grid {
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+
+    .clock-card {
+        padding: 21px;
+    }
+
+    .city {
+        font-size: 21px;
+    }
+
+    .clock-display {
+        font-size: 38px;
+    }
+
+    .footer {
+        margin-top: 70px;
+        padding-top: 50px;
+    }
+
+}
+
+/* SMALL PHONES */
+@media (max-width: 360px) {
+
+    .app-container {
+        width: 92%;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .theme-btn {
+        padding: 7px 9px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .clock-display {
+        font-size: 32px;
+    }
+
+    .card-bottom {
+        gap: 10px;
+    }
+
+}
